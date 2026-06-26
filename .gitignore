@@ -1,0 +1,34 @@
+# Build / dependency artifacts
+node_modules/
+cdk.out/
+infra/cdk.out/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local env / secrets
+.env
+.env.*
+!.env.example
+*-secret*
+*-credentials*
+scripts/verify/_*_token.json
+
+# 발표 덱 — 실계정 ID가 슬라이드에 박혀 있어 퍼블릭 리포에 올리지 않음
+workshop/track0-overview/slides/
+
+# AgentCore Runtime ZIP build artifacts
+agents/*/deployment_package/
+agents/*/deployment_package.zip
+agents/*/.venv/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
